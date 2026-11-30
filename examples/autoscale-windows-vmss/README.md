@@ -124,7 +124,7 @@ resource "azurerm_subnet_nat_gateway_association" "this" {
 # This is the module call
 module "terraform_azurerm_avm_res_compute_virtualmachinescaleset" {
   source  = "Azure/avm-res-compute-virtualmachinescaleset/azurerm"
-  version = "0.11.3"
+  version = "0.11.4"
 
   extension_protected_setting = {}
   location                    = azurerm_resource_group.this.location
@@ -365,7 +365,7 @@ Version: 0.3.0
 
 Source: Azure/avm-res-compute-virtualmachinescaleset/azurerm
 
-Version: 0.11.3
+Version: 0.11.4
 
 <!-- markdownlint-disable-next-line MD041 -->
 ## Data Collection
