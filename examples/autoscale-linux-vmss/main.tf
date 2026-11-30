@@ -112,7 +112,7 @@ resource "tls_private_key" "example_ssh" {
 
 module "terraform_azurerm_avm_res_compute_virtualmachinescaleset" {
   source  = "Azure/avm-res-compute-virtualmachinescaleset/azurerm"
-  version = "0.11.3"
+  version = "0.11.4"
 
   extension_protected_setting = {}
   location                    = azurerm_resource_group.this.location
